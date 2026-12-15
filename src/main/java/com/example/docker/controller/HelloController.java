@@ -10,7 +10,7 @@ public class HelloController {
 
     @GetMapping("/")
     public String home() {
-        return "Spring Boot Docker application is running!";
+        return "Spring Boot Docker application is running! Heng adi pa bsdk \n";
     }
 
     @GetMapping("/hello")
